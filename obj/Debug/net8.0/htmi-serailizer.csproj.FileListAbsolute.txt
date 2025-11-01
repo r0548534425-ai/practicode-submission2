@@ -1,0 +1,16 @@
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\htmi-serailizer.exe
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\htmi-serailizer.deps.json
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\htmi-serailizer.runtimeconfig.json
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\htmi-serailizer.dll
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\htmi-serailizer.pdb
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.GeneratedMSBuildEditorConfig.editorconfig
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.AssemblyInfoInputs.cache
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.AssemblyInfo.cs
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.csproj.CoreCompileInputs.cache
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.dll
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\refint\htmi-serailizer.dll
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.pdb
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\htmi-serailizer.genruntimeconfig.cache
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\obj\Debug\net8.0\ref\htmi-serailizer.dll
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\HtmlTags.json
+D:\תכנות ו\פרקטיקוד\הגשה 2\htmi-serailizer\htmi-serailizer\bin\Debug\net8.0\HtmlVoidTags.json
